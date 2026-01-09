@@ -1,0 +1,14 @@
+# Proxmox VMID Manager - Add these to your .gitignore
+
+# Environment variables with sensitive credentials
+.env
+
+# Generated reports (optional - comment out if you want to track reports)
+proxmox_reports/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
